@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Meta Ads Reporting (EGP)</title>
+  <link rel="stylesheet" href="/styles.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <header>
+    <h1>Meta Ads Reporting Dashboard</h1>
+    <div class="filters">
+      <label>Accounts <select id="accountSelect" multiple></select></label>
+      <label>From <input type="date" id="fromDate" /></label>
+      <label>To <input type="date" id="toDate" /></label>
+      <button id="refreshBtn">Refresh</button>
+      <button id="syncBtn">Run Sync</button>
+    </div>
+    <div id="syncInfo"></div>
+  </header>
+
+  <section class="kpis" id="kpis"></section>
+
+  <section class="grid2">
+    <div class="card"><h3>Spend vs ROAS</h3><canvas id="trendChart"></canvas></div>
+    <div class="card"><h3>Funnel</h3><div id="funnel"></div></div>
+  </section>
+
+  <section class="grid2">
+    <div class="card"><h3>Creative Winners</h3><table id="winners"></table></div>
+    <div class="card"><h3>Creative Losers / Fatigue</h3><table id="losers"></table></div>
+  </section>
+
+  <section class="card">
+    <h3>Alerts</h3>
+    <ul id="alerts"></ul>
+  </section>
+
+  <section class="card">
+    <h3>AI Analysis</h3>
+    <pre id="analysis"></pre>
+  </section>
+
+  <script src="/app.js"></script>
+</body>
+</html>
